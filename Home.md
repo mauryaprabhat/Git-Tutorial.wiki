@@ -4,6 +4,7 @@ save you local changes to your local branch <br/>
 	git add ./ file_name   -> stages your changes to your  local branch <br/>
 	git commit -m 'your_msg_' -> commit your local changes in your branch only <br/>. 
 	git pull origin master	-> get latest code from master branch <br/>
+       git pull --rebase <br/>
 **Push** <br/>
 git push origin Prabhat -> push and saves code to the server with your previous commit messages.<br/>
 
